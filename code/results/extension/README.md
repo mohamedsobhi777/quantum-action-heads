@@ -44,7 +44,7 @@ comes from `action_shots`, `episode_shots`, pilot and production totals.
 
 ## Regenerate traces and audit the results
 
-Run the [setup commands](../../../README.md#run-locally) first. Full trajectories and
+Run the [setup commands](../../../docs/reproduction.md#setup) first. Full trajectories and
 per-episode costs are generated locally. From the repository root of a fresh clone,
 restore the saved checkpoints:
 
