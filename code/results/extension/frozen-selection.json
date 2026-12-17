@@ -1,0 +1,63 @@
+{
+  "validation_sha256": "44d5c8af7d300feb29fb0c7c84afaf08e4be25ed04a2ef775a8adb404d2b4cc6",
+  "exact_success": 0.705138888888889,
+  "allocations": [
+    {
+      "mode": "adaptive",
+      "n_steps": 2,
+      "shots": 256,
+      "tolerance": 0.012,
+      "pilot": 16,
+      "minimum": 16,
+      "maximum": 1024
+    },
+    {
+      "mode": "distance",
+      "n_steps": 2,
+      "shots": 256,
+      "tolerance": 0.003,
+      "pilot": 16,
+      "minimum": 16,
+      "maximum": 1024
+    }
+  ],
+  "candidates": [
+    {
+      "mode": "adaptive",
+      "tolerance": 0.003,
+      "success": 0.6677777777777777,
+      "shots": 2080.0
+    },
+    {
+      "mode": "adaptive",
+      "tolerance": 0.006,
+      "success": 0.6677777777777777,
+      "shots": 2079.978187349852
+    },
+    {
+      "mode": "adaptive",
+      "tolerance": 0.012,
+      "success": 0.6605555555555555,
+      "shots": 2006.2325582470562
+    },
+    {
+      "mode": "distance",
+      "tolerance": 0.003,
+      "success": 0.6677777777777777,
+      "shots": 2048.0
+    },
+    {
+      "mode": "distance",
+      "tolerance": 0.006,
+      "success": 0.6677777777777777,
+      "shots": 2048.0
+    },
+    {
+      "mode": "distance",
+      "tolerance": 0.012,
+      "success": 0.6677777777777777,
+      "shots": 2048.0
+    }
+  ],
+  "manifest_sha256": "aea4d913147b98b79f2404ec9ddf5abca77bc05278c2d8e5663370a43a53d1e9"
+}

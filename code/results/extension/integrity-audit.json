@@ -1,0 +1,22 @@
+{
+  "matched": {
+    "rows": 180,
+    "episodes": 92160,
+    "collision_contacts": 43547,
+    "sha256": "af90e2ca09ee13060ae5d963254de868ffcdad8750c038484c9ec6d2add35545"
+  },
+  "validation": {
+    "rows": 150,
+    "episodes": 72000,
+    "collision_contacts": 26711,
+    "sha256": "44d5c8af7d300feb29fb0c7c84afaf08e4be25ed04a2ef775a8adb404d2b4cc6"
+  },
+  "confirmatory": {
+    "rows": 90,
+    "episodes": 46080,
+    "collision_contacts": 18417,
+    "sha256": "45a11fdcf9080e13a88471ede7b687a9cddd52bed3e384ca77d2b1590f562de8"
+  },
+  "frozen_selection_matches": true,
+  "mechanism_rows": 135
+}

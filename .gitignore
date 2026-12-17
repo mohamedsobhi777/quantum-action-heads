@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv*/
+.env*
+.pytest_cache/
+.coverage*
+code/runs/
+code/results/eval.jsonl
+code/results/extension/traces/
+code/results/extension-reproduction/
+code/results/rebuilt/
+figures/

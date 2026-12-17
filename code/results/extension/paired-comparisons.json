@@ -1,0 +1,458 @@
+[
+  {
+    "clearance": 0.4,
+    "mode": "adaptive",
+    "baseline_shots": 64,
+    "success_difference": 0.283203125,
+    "seed_differences": [
+      0.205078125,
+      0.31640625,
+      0.337890625,
+      0.37109375,
+      0.185546875
+    ],
+    "paired_t_interval_95": [
+      0.18034456875515747,
+      0.3860616812448425
+    ],
+    "note": "five training seeds, fixed dataset; descriptive intervals, no multiplicity correction",
+    "action_cost_ratio": 15.545971219620606
+  },
+  {
+    "clearance": 0.4,
+    "mode": "adaptive",
+    "baseline_shots": 256,
+    "success_difference": 0.053125,
+    "seed_differences": [
+      0.03125,
+      0.0859375,
+      0.048828125,
+      0.076171875,
+      0.0234375
+    ],
+    "paired_t_interval_95": [
+      0.019204682281830518,
+      0.08704531771816948
+    ],
+    "note": "five training seeds, fixed dataset; descriptive intervals, no multiplicity correction",
+    "action_cost_ratio": 3.8864928049051515
+  },
+  {
+    "clearance": 0.4,
+    "mode": "adaptive",
+    "baseline_shots": 1024,
+    "success_difference": -0.0015625,
+    "seed_differences": [
+      -0.0078125,
+      0.01953125,
+      0.0,
+      -0.00390625,
+      -0.015625
+    ],
+    "paired_t_interval_95": [
+      -0.017864230760298125,
+      0.014739230760298124
+    ],
+    "note": "five training seeds, fixed dataset; descriptive intervals, no multiplicity correction",
+    "action_cost_ratio": 0.9716232012262879
+  },
+  {
+    "clearance": 0.4,
+    "mode": "adaptive",
+    "baseline_shots": null,
+    "success_difference": -0.020703125,
+    "seed_differences": [
+      -0.009765625,
+      -0.021484375,
+      -0.01953125,
+      -0.025390625,
+      -0.02734375
+    ],
+    "paired_t_interval_95": [
+      -0.029207003653205107,
+      -0.012199246346794892
+    ],
+    "note": "five training seeds, fixed dataset; descriptive intervals, no multiplicity correction",
+    "action_cost_ratio": null
+  },
+  {
+    "clearance": 0.4,
+    "mode": "distance",
+    "baseline_shots": 64,
+    "success_difference": 0.284765625,
+    "seed_differences": [
+      0.212890625,
+      0.296875,
+      0.337890625,
+      0.375,
+      0.201171875
+    ],
+    "paired_t_interval_95": [
+      0.19008596301520686,
+      0.3794452869847932
+    ],
+    "note": "five training seeds, fixed dataset; descriptive intervals, no multiplicity correction",
+    "action_cost_ratio": 16.0
+  },
+  {
+    "clearance": 0.4,
+    "mode": "distance",
+    "baseline_shots": 256,
+    "success_difference": 0.0546875,
+    "seed_differences": [
+      0.0390625,
+      0.06640625,
+      0.048828125,
+      0.080078125,
+      0.0390625
+    ],
+    "paired_t_interval_95": [
+      0.032266883201678254,
+      0.07710811679832175
+    ],
+    "note": "five training seeds, fixed dataset; descriptive intervals, no multiplicity correction",
+    "action_cost_ratio": 4.0
+  },
+  {
+    "clearance": 0.4,
+    "mode": "distance",
+    "baseline_shots": 1024,
+    "success_difference": 0.0,
+    "seed_differences": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "paired_t_interval_95": [
+      0.0,
+      0.0
+    ],
+    "note": "five training seeds, fixed dataset; descriptive intervals, no multiplicity correction",
+    "action_cost_ratio": 1.0
+  },
+  {
+    "clearance": 0.4,
+    "mode": "distance",
+    "baseline_shots": null,
+    "success_difference": -0.019140625,
+    "seed_differences": [
+      -0.001953125,
+      -0.041015625,
+      -0.01953125,
+      -0.021484375,
+      -0.01171875
+    ],
+    "paired_t_interval_95": [
+      -0.037073840271136894,
+      -0.0012074097288631083
+    ],
+    "note": "five training seeds, fixed dataset; descriptive intervals, no multiplicity correction",
+    "action_cost_ratio": null
+  },
+  {
+    "clearance": 0.25,
+    "mode": "adaptive",
+    "baseline_shots": 64,
+    "success_difference": 0.39609375,
+    "seed_differences": [
+      0.458984375,
+      0.4296875,
+      0.28125,
+      0.37109375,
+      0.439453125
+    ],
+    "paired_t_interval_95": [
+      0.30661802679004035,
+      0.4855694732099597
+    ],
+    "note": "five training seeds, fixed dataset; descriptive intervals, no multiplicity correction",
+    "action_cost_ratio": 15.796036642001553
+  },
+  {
+    "clearance": 0.25,
+    "mode": "adaptive",
+    "baseline_shots": 256,
+    "success_difference": 0.11328125,
+    "seed_differences": [
+      0.125,
+      0.140625,
+      0.091796875,
+      0.099609375,
+      0.109375
+    ],
+    "paired_t_interval_95": [
+      0.08885270954283828,
+      0.13770979045716172
+    ],
+    "note": "five training seeds, fixed dataset; descriptive intervals, no multiplicity correction",
+    "action_cost_ratio": 3.9490091605003883
+  },
+  {
+    "clearance": 0.25,
+    "mode": "adaptive",
+    "baseline_shots": 1024,
+    "success_difference": -0.007421875,
+    "seed_differences": [
+      -0.01171875,
+      0.01953125,
+      -0.021484375,
+      -0.0234375,
+      0.0
+    ],
+    "paired_t_interval_95": [
+      -0.029405555692660977,
+      0.014561805692660976
+    ],
+    "note": "five training seeds, fixed dataset; descriptive intervals, no multiplicity correction",
+    "action_cost_ratio": 0.9872522901250971
+  },
+  {
+    "clearance": 0.25,
+    "mode": "adaptive",
+    "baseline_shots": null,
+    "success_difference": -0.031640625,
+    "seed_differences": [
+      -0.033203125,
+      -0.03515625,
+      -0.00390625,
+      -0.0625,
+      -0.0234375
+    ],
+    "paired_t_interval_95": [
+      -0.05800231428785435,
+      -0.0052789357121456465
+    ],
+    "note": "five training seeds, fixed dataset; descriptive intervals, no multiplicity correction",
+    "action_cost_ratio": null
+  },
+  {
+    "clearance": 0.25,
+    "mode": "distance",
+    "baseline_shots": 64,
+    "success_difference": 0.403515625,
+    "seed_differences": [
+      0.470703125,
+      0.41015625,
+      0.302734375,
+      0.39453125,
+      0.439453125
+    ],
+    "paired_t_interval_95": [
+      0.32478447376489683,
+      0.48224677623510315
+    ],
+    "note": "five training seeds, fixed dataset; descriptive intervals, no multiplicity correction",
+    "action_cost_ratio": 16.0
+  },
+  {
+    "clearance": 0.25,
+    "mode": "distance",
+    "baseline_shots": 256,
+    "success_difference": 0.120703125,
+    "seed_differences": [
+      0.13671875,
+      0.12109375,
+      0.11328125,
+      0.123046875,
+      0.109375
+    ],
+    "paired_t_interval_95": [
+      0.10760057202238338,
+      0.1338056779776166
+    ],
+    "note": "five training seeds, fixed dataset; descriptive intervals, no multiplicity correction",
+    "action_cost_ratio": 4.0
+  },
+  {
+    "clearance": 0.25,
+    "mode": "distance",
+    "baseline_shots": 1024,
+    "success_difference": 0.0,
+    "seed_differences": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "paired_t_interval_95": [
+      0.0,
+      0.0
+    ],
+    "note": "five training seeds, fixed dataset; descriptive intervals, no multiplicity correction",
+    "action_cost_ratio": 1.0
+  },
+  {
+    "clearance": 0.25,
+    "mode": "distance",
+    "baseline_shots": null,
+    "success_difference": -0.02421875,
+    "seed_differences": [
+      -0.021484375,
+      -0.0546875,
+      0.017578125,
+      -0.0390625,
+      -0.0234375
+    ],
+    "paired_t_interval_95": [
+      -0.05766780809293719,
+      0.009230308092937189
+    ],
+    "note": "five training seeds, fixed dataset; descriptive intervals, no multiplicity correction",
+    "action_cost_ratio": null
+  },
+  {
+    "clearance": 0.15,
+    "mode": "adaptive",
+    "baseline_shots": 64,
+    "success_difference": 0.3953125,
+    "seed_differences": [
+      0.435546875,
+      0.33203125,
+      0.263671875,
+      0.525390625,
+      0.419921875
+    ],
+    "paired_t_interval_95": [
+      0.27042563807589687,
+      0.5201993619241031
+    ],
+    "note": "five training seeds, fixed dataset; descriptive intervals, no multiplicity correction",
+    "action_cost_ratio": 15.695850060986325
+  },
+  {
+    "clearance": 0.15,
+    "mode": "adaptive",
+    "baseline_shots": 256,
+    "success_difference": 0.166015625,
+    "seed_differences": [
+      0.19140625,
+      0.16015625,
+      0.09765625,
+      0.18359375,
+      0.197265625
+    ],
+    "paired_t_interval_95": [
+      0.1154437416965341,
+      0.2165875083034659
+    ],
+    "note": "five training seeds, fixed dataset; descriptive intervals, no multiplicity correction",
+    "action_cost_ratio": 3.9239625152465814
+  },
+  {
+    "clearance": 0.15,
+    "mode": "adaptive",
+    "baseline_shots": 1024,
+    "success_difference": -0.005078125,
+    "seed_differences": [
+      -0.02734375,
+      -0.0078125,
+      -0.017578125,
+      0.01171875,
+      0.015625
+    ],
+    "paired_t_interval_95": [
+      -0.02805561929638978,
+      0.017899369296389783
+    ],
+    "note": "five training seeds, fixed dataset; descriptive intervals, no multiplicity correction",
+    "action_cost_ratio": 0.9809906288116453
+  },
+  {
+    "clearance": 0.15,
+    "mode": "adaptive",
+    "baseline_shots": null,
+    "success_difference": -0.073046875,
+    "seed_differences": [
+      -0.060546875,
+      -0.0703125,
+      -0.091796875,
+      -0.05078125,
+      -0.091796875
+    ],
+    "paired_t_interval_95": [
+      -0.09596031147925956,
+      -0.05013343852074044
+    ],
+    "note": "five training seeds, fixed dataset; descriptive intervals, no multiplicity correction",
+    "action_cost_ratio": null
+  },
+  {
+    "clearance": 0.15,
+    "mode": "distance",
+    "baseline_shots": 64,
+    "success_difference": 0.400390625,
+    "seed_differences": [
+      0.462890625,
+      0.33984375,
+      0.28125,
+      0.513671875,
+      0.404296875
+    ],
+    "paired_t_interval_95": [
+      0.2849034147664029,
+      0.5158778352335971
+    ],
+    "note": "five training seeds, fixed dataset; descriptive intervals, no multiplicity correction",
+    "action_cost_ratio": 16.0
+  },
+  {
+    "clearance": 0.15,
+    "mode": "distance",
+    "baseline_shots": 256,
+    "success_difference": 0.17109375,
+    "seed_differences": [
+      0.21875,
+      0.16796875,
+      0.115234375,
+      0.171875,
+      0.181640625
+    ],
+    "paired_t_interval_95": [
+      0.12500462327211478,
+      0.2171828767278852
+    ],
+    "note": "five training seeds, fixed dataset; descriptive intervals, no multiplicity correction",
+    "action_cost_ratio": 4.0
+  },
+  {
+    "clearance": 0.15,
+    "mode": "distance",
+    "baseline_shots": 1024,
+    "success_difference": 0.0,
+    "seed_differences": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "paired_t_interval_95": [
+      0.0,
+      0.0
+    ],
+    "note": "five training seeds, fixed dataset; descriptive intervals, no multiplicity correction",
+    "action_cost_ratio": 1.0
+  },
+  {
+    "clearance": 0.15,
+    "mode": "distance",
+    "baseline_shots": null,
+    "success_difference": -0.06796875,
+    "seed_differences": [
+      -0.033203125,
+      -0.0625,
+      -0.07421875,
+      -0.0625,
+      -0.107421875
+    ],
+    "paired_t_interval_95": [
+      -0.10118852104792508,
+      -0.034748978952074905
+    ],
+    "note": "five training seeds, fixed dataset; descriptive intervals, no multiplicity correction",
+    "action_cost_ratio": null
+  }
+]
